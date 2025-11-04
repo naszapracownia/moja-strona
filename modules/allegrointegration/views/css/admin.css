@@ -1,0 +1,8 @@
+#allegrointegration-logs {
+    max-height: 320px;
+    overflow: auto;
+    background: #fff;
+    border: 1px solid #d3d8db;
+    padding: 1rem;
+    font-family: monospace;
+}
